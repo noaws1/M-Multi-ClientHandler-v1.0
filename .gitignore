@@ -1,0 +1,12 @@
+node_modules/
+dist/
+accounts.json
+app.asar
+icon.ico
+clean-code.js
+update-exe.js
+.env
+Roblox Multi-Client.exe
+RobloxMultiClient.exe
+M-Multi ClientHandler.exe
+handle64.exe
